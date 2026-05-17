@@ -1,3 +1,4 @@
+
 # Olá, eu sou a Juliana 👋
 
 Este GitHub reúne meus estudos, projetos e práticas voltadas para Engenharia de Qualidade, automação de testes e evolução contínua em QA.
